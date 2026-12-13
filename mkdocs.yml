@@ -13,8 +13,8 @@ nav:
       - Terraform/Terraform.md
       - Terraform/Develop_Terraform.md
   - Kubernetes:
-      - Kubernetes/CKA.md
-      - Kubernetes/CKA_Checklist.md
+      - Kubernetes/CKA/CKA.md
+      - Kubernetes/CKA/CKA_Checklist.md
       - CKA Exercises:
           - Kubernetes/CKA/exercises/Day1.md
           - Kubernetes/CKA/exercises/Day2.md
@@ -88,6 +88,10 @@ nav:
           - Kubernetes/CKA/skeletons/limitrange.md
           - Kubernetes/CKA/skeletons/hpa.md
           - Kubernetes/CKA/skeletons/validatingadmissionpolicy.md
+      - CKS:
+          - Kubernetes/CKS/CKS.md
+          - Kubernetes/CKS/CKS_Checklist.md
+          - Kubernetes/CKS/note/syllabus.md
 
 theme:
   name: material
